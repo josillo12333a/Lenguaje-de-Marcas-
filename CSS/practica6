@@ -1,0 +1,10 @@
+PRÁCTICA 06.- Analiza el código y responde ¿Qué hacen las siguientes reglas
+CSS?
+1) table p {text-align: justify}
+Justifica el texto de todos los párrafos  que estén dentro de una tabla 
+2) table p a {word-spacing: 10px}
+Añade una separación de 10 píxeles entre palabras en los enlaces que estén dentro de un párrafo, y este a su vez dentro de una tabla 
+3) table, p, a {background-image: gato.gif}
+Pone la imagen gato.gif como fondo por separado a todas las tablas, párrafos y enlaces de la web
+4) p * a {border-top: solid 2px green}
+Pone un borde superior sólido, verde y de 2 píxeles a los enlaces (<a>) que estén dentro de un párrafo (<p>),
